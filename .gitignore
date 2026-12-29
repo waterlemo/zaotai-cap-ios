@@ -1,0 +1,6 @@
+node_modules/
+ios/App/build/
+ios/App/App/public/
+Payload/
+*.ipa
+.DS_Store
